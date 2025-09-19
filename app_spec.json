@@ -1,0 +1,1 @@
+{"name": "28-we-need-a-tool-that-acts-as-a--firebase-090604", "spec": {"port": 8000, "containers": [{"image": "", "name": "28-we-need-a-tool-that-acts-as-a--firebase-090604", "port": 8000, "registry_secret": "benchmarks-docker-credentials"}]}}
